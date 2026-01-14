@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promo 2025</title>
+    <style>
+        body { background: #f9f9f9; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; font-family: sans-serif; }
+        .card { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.1); text-align: center; width: 80%; }
+        .btn { background: #25D366; color: white; padding: 15px 25px; text-decoration: none; border-radius: 30px; display: inline-block; margin-top: 20px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Marhba bikom f Promo 2026</h2>
+        <p>Kliké hna bach dkhlo l-groupe WhatsApp</p>
+        <a href="https://chat.prom2026.com/aicha_jde" class="btn">Join Group</a>
+    </div>
+</body>
+</html>
